@@ -1,8 +1,6 @@
 /* celsius-to-fahrenheit.js */
-function celsiusToFahrenheit(celsius) {
-  return celsius * (9/5) + 32;
-}
-
+const converters = require('./converters.cjs');
+// const { celsiusToFahrenheit } = require('./converters.js');
 const celsiusInput = process.argv[2]; // get the 3rd input from the argument list
 const fahrenheitValue = celsiusToFahrenheit(celsiusInput);
 
